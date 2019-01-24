@@ -1,1 +1,1 @@
-Welcome to the darklight wiki!
+Welcome to the DarkLight wiki page!
