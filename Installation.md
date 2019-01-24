@@ -1,0 +1,3 @@
+## Dependencies
+* Docker
+* docker-compose
