@@ -1,0 +1,1 @@
+How to add my own collector.
