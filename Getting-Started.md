@@ -1,4 +1,4 @@
-## Dependencies
+## Pre-requirements
 * Docker
 * docker-compose
 * Amazon Web Service S3 (Access Key, Secret Access Key from AWS IAM)
