@@ -3,7 +3,7 @@
 * docker-compose
 * Amazon Web Service S3 (Access Key, Secret Access Key from AWS IAM)
 
-## 1. Clone the engine
+## 1. Clone the repository
 ```
 git clone https://github.com/bunseokbot/darklight.git
 ```
