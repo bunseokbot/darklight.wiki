@@ -65,6 +65,6 @@ env CONFIG_FILE=<CONFIG_FILE_PATH>
 ## 4. Run core engine
 Compose all core engine code and check all the containers running normally after you compose it.
 ```
-docker-compose build worker // run if you edit the code or initial running
+docker-compose build worker // use this command if you edited the code or initial run.
 docker-compose up -d
 ```
