@@ -56,6 +56,9 @@ REGION_NAME=<YOUR_REGION_NAME>
 BUCKET_NAME=darklight
 ```
 
+If you want to save the screenshot on local. Keep BUCKET_NAME as blank then it'll be saved at the screenshot directory on worker container.
+You can pull it from the worker container or use volume sharing `/usr/src/app/screenshot` if you want to get files automatically at the host.
+
 ### Setting configuration file path
 Set the `config.ini` file path into environment variable.
 ```
